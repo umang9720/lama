@@ -1,0 +1,91 @@
+main {
+  height: 100%;
+  width: 100%;
+  background-color: #2d2d2d;
+
+  section {
+    height: 100%;
+    width: 100%;
+  }
+
+  .conversation-area {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+
+    .message.assistant.typing-indicator {
+      font-style: italic;
+      color: gray;
+    }
+    .loading-screen {
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: #444;
+    }
+
+    .typing-indicator {
+      font-style: italic;
+      color: gray;
+    }
+
+    .messages {
+      height: 100%;
+      width: 70%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.1em;
+      padding-bottom: 4rem;
+      padding: 0.5em;
+
+      .message {
+        width: fit-content;
+        padding: 0.5em 1em;
+        background-color: #4a4a4a;
+        border-radius: 0.5rem;
+        color: rgb(255, 255, 255);
+        max-width: 75%;
+        margin-bottom: 1em;
+
+        &.user {
+          align-self: flex-end;
+        }
+      }
+    }
+    .input-area {
+      width: 70%;
+      position: absolute;
+      background-color: #3c3c3c;
+      border: 1px solid #3c3c3c;
+      bottom: 2rem;
+      border-radius: 0.5em;
+
+      input {
+        width: 80%;
+        height: 2rem;
+        padding: 0.5em 0.7em;
+        outline: none;
+        border-radius: 0.5rem;
+        background-color: transparent;
+        border: none;
+        color: rgb(226, 205, 205);
+      }
+
+      button {
+        width: 20%;
+        padding: 0.5em 0.7em;
+        background-color: #161616;
+        border: none;
+        border-radius: 0.45rem;
+        color: rgb(226, 205, 205);
+        cursor: pointer;
+      }
+    }
+  }
+}
